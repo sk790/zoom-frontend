@@ -27,7 +27,7 @@ const LiveLearningPlatform = () => {
   const [isRemoteConnected, setIsRemoteConnected] = useState(false);
   const [isRemoteScreenSharing, setIsRemoteScreenSharing] = useState(false); // Track remote screen share
   const [connectionStatus, setConnectionStatus] = useState("Initializing...");
-  const [serverUrl, setServerUrl] = useState("ws://localhost:3001");
+  const [serverUrl, setServerUrl] = useState("https://zoom-backend-6wfm.onrender.com");
   const [showServerConfig, setShowServerConfig] = useState(false);
   const [isFocusMode, setIsFocusMode] = useState(false); // For focus mode
 
